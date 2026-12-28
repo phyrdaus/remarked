@@ -102,7 +102,7 @@ jobs:
       - name: Log in to Microsoft Entra ID
         # Third-party action in the job that can get a Marketplace token:
         # pinned to a commit, not a movable tag. Dependabot updates the SHA.
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
